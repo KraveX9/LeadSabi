@@ -1,0 +1,9 @@
+SEND ATTEMPT to 182244253675722: HTTP 200 | Response: {"success":true} | CurlError: 
+SEND ATTEMPT to 182244253675722: API Error: HTTP 404
+RESPONSE: HTTP 200 | {"success":true} | Error: 
+SEND ATTEMPT to 182244253675722: API Error: HTTP 404
+RESPONSE: HTTP 200 | {"success":true} | Error: 
+SEND ATTEMPT to 182244253675722: Noted. What type of property? 1bed, 2bed, 3bed, land, shop?
+RESPONSE: HTTP 200 | {"success":true} | Error: 
+SEND ATTEMPT to JID: 2347078064133 | Text: DIAGNOSTIC TEST - 14:46:32
+RESPONSE: HTTP 0 |  | Error: Failed to connect to localhost port 3000 after 2220 ms: Couldn't connect to server

@@ -1,0 +1,29 @@
+2026-11-29 01:27:02 - RAW PAYLOAD: {"from":"182244253675722@lid","body":"Hello"}
+CLEAN FROM: 182244253675722 | TEXT: Hello
+
+=== 2026-11-29 01:37:49 ===
+RAW: {"from":"182244253675722@lid","body":"Hello"}
+FROM: 182244253675722@lid | TEXT: Hello
+Found existing lead: 1
+Processing with AI...
+AI Response: API Error: HTTP 404 | Score: 0 | Status: warm
+Send result: SUCCESS
+
+=== 2026-11-29 01:41:19 ===
+RAW: {"from":"182244253675722@lid","body":"Hello"}
+FROM: 182244253675722@lid | TEXT: Hello
+Found existing lead: 1
+Processing with AI...
+AI Response: API Error: HTTP 404 | Score: 0 | Status: warm
+Send result: SUCCESS
+2026-11-29 01:47:22 - RAW PAYLOAD: {"from":"182244253675722@lid","body":"Hello"}
+CLEAN FROM: 182244253675722 | TEXT: Hello
+
+2026-11-29 14:54:11 RAW: {"from":"182244253675722@lid","body":"Hi"}
+EXCEPTION: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+
+2026-11-29 14:59:09 RAW: {"from":"182244253675722@lid","body":"Hi"}
+EXCEPTION: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+
+2026-11-29 15:03:29 RAW: {"from":"182244253675722@lid","body":"Hi","originalJid":"182244253675722@lid"}
+EXCEPTION: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens

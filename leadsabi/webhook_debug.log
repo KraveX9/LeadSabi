@@ -1,0 +1,40 @@
+2026-11-29 00:52:36 - RAW PAYLOAD: {"from":"182244253675722@lid","body":"Hello"}
+CLEAN FROM: 182244253675722@lid | TEXT: Hello
+ERROR: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+2026-11-29 01:20:06 - RAW PAYLOAD: {"from":"182244253675722@lid","body":"Hello"}
+CLEAN FROM: 182244253675722@lid | TEXT: Hello
+ERROR: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+
+=== 2026-11-29 15:17:36 ===
+RAW: {"from":"182244253675722@lid","body":"Hello"}
+FROM: 182244253675722@lid | TEXT: Hello
+Found existing lead: 1
+Processing with qualification service...
+EXCEPTION: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+#0 C:\xampp\htdocs\leadsabi\app\config\database.php(28): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\leadsabi\app\services\QualificationService.php(37): Database->query('UPDATE leads SE...', Array)
+#2 C:\xampp\htdocs\leadsabi\webhooks\whatsapp.php(71): QualificationService->processMessage(1, 'Hello')
+#3 {main}
+
+=== 2026-11-29 15:23:33 ===
+RAW: {"from":"status@broadcast","body":"The smartest thing a brilliant person could do \nIs study like dummy."}
+FROM: status@broadcast | TEXT: The smartest thing a brilliant person could do 
+Is study like dummy.
+Creating new lead for status@broadcast
+Processing with qualification service...
+EXCEPTION: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+#0 C:\xampp\htdocs\leadsabi\app\config\database.php(28): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\leadsabi\app\services\QualificationService.php(37): Database->query('UPDATE leads SE...', Array)
+#2 C:\xampp\htdocs\leadsabi\webhooks\whatsapp.php(71): QualificationService->processMessage(4, 'The smartest th...')
+#3 {main}
+
+=== 2026-11-29 15:24:59 ===
+RAW: {"from":"status@broadcast","body":"The smartest thing a brilliant person could do is study like a novice"}
+FROM: status@broadcast | TEXT: The smartest thing a brilliant person could do is study like a novice
+Found existing lead: 4
+Processing with qualification service...
+EXCEPTION: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+#0 C:\xampp\htdocs\leadsabi\app\config\database.php(28): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\leadsabi\app\services\QualificationService.php(37): Database->query('UPDATE leads SE...', Array)
+#2 C:\xampp\htdocs\leadsabi\webhooks\whatsapp.php(71): QualificationService->processMessage(4, 'The smartest th...')
+#3 {main}
